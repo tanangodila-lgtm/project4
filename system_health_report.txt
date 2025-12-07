@@ -1,0 +1,242 @@
+
+Host Name:                 DESKTOP-561BVJ1
+OS Name:                   Microsoft Windows 10 Pro
+OS Version:                10.0.19045 N/A Build 19045
+OS Manufacturer:           Microsoft Corporation
+OS Configuration:          Standalone Workstation
+OS Build Type:             Multiprocessor Free
+Registered Owner:          dylaatanango4@gmail.com
+Registered Organization:   
+Product ID:                00330-80000-00000-AA934
+Original Install Date:     11/27/2025, 2:32:51 PM
+System Boot Time:          12/5/2025, 6:49:17 PM
+System Manufacturer:       innotek GmbH
+System Model:              VirtualBox
+System Type:               x64-based PC
+Processor(s):              1 Processor(s) Installed.
+                           [01]: Intel64 Family 6 Model 154 Stepping 3 GenuineIntel ~3110 Mhz
+BIOS Version:              innotek GmbH VirtualBox, 12/1/2006
+Windows Directory:         C:\Windows
+System Directory:          C:\Windows\system32
+Boot Device:               \Device\HarddiskVolume1
+System Locale:             en-us;English (United States)
+Input Locale:              en-us;English (United States)
+Time Zone:                 (UTC+08:00) Kuala Lumpur, Singapore
+Total Physical Memory:     2,048 MB
+Available Physical Memory: 707 MB
+Virtual Memory: Max Size:  3,982 MB
+Virtual Memory: Available: 974 MB
+Virtual Memory: In Use:    3,008 MB
+Page File Location(s):     D:\pagefile.sys
+Domain:                    WORKGROUP
+Logon Server:              \\DESKTOP-561BVJ1
+Hotfix(s):                 9 Hotfix(s) Installed.
+                           [01]: KB5066130
+                           [02]: KB5031988
+                           [03]: KB5011048
+                           [04]: KB5015684
+                           [05]: KB5066791
+                           [06]: KB5014032
+                           [07]: KB5032907
+                           [08]: KB5066790
+                           [09]: KB5071982
+Network Card(s):           1 NIC(s) Installed.
+                           [01]: Intel(R) PRO/1000 MT Desktop Adapter
+                                 Connection Name: Ethernet
+                                 DHCP Enabled:    Yes
+                                 DHCP Server:     10.0.2.2
+                                 IP address(es)
+                                 [01]: 10.0.2.15
+                                 [02]: fe80::49fd:12b1:1e0a:e22d
+                                 [03]: fd17:625c:f037:2:1117:6407:65f6:2d9d
+                                 [04]: fd17:625c:f037:2:8a4a:cd96:170d:59a3
+Hyper-V Requirements:      A hypervisor has been detected. Features required for Hyper-V will not be displayed.
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+System Idle Process              0 Services                   0          8 K
+System                           4 Services                   0        140 K
+Registry                        72 Services                   0     25,788 K
+smss.exe                       312 Services                   0        236 K
+csrss.exe                      412 Services                   0      1,816 K
+wininit.exe                    480 Services                   0        120 K
+csrss.exe                      488 Console                    1      1,892 K
+winlogon.exe                   548 Console                    1      1,908 K
+services.exe                   572 Services                   0      4,608 K
+lsass.exe                      580 Services                   0      9,620 K
+fontdrvhost.exe                684 Console                    1      1,120 K
+fontdrvhost.exe                692 Services                   0        116 K
+svchost.exe                    708 Services                   0     18,664 K
+svchost.exe                    800 Services                   0     10,844 K
+dwm.exe                        888 Console                    1     69,828 K
+svchost.exe                    976 Services                   0     12,260 K
+svchost.exe                   1000 Services                   0     75,200 K
+svchost.exe                   1008 Services                   0     13,136 K
+svchost.exe                    352 Services                   0     61,040 K
+svchost.exe                    876 Services                   0     18,200 K
+svchost.exe                   1144 Services                   0     11,488 K
+Memory Compression            1276 Services                   0    112,504 K
+svchost.exe                   1360 Services                   0      5,836 K
+svchost.exe                   1428 Services                   0     15,244 K
+svchost.exe                   1452 Services                   0      2,744 K
+svchost.exe                   1468 Services                   0      3,340 K
+spoolsv.exe                   1596 Services                   0      2,184 K
+svchost.exe                   1640 Services                   0      7,032 K
+svchost.exe                   1864 Services                   0     18,024 K
+MsMpEng.exe                   1976 Services                   0    101,224 K
+SearchIndexer.exe             1696 Services                   0     18,688 K
+svchost.exe                   2180 Services                   0      1,584 K
+AggregatorHost.exe            2356 Services                   0      2,828 K
+NisSrv.exe                    2556 Services                   0      2,076 K
+svchost.exe                   2772 Services                   0      1,736 K
+sihost.exe                    2872 Console                    1     17,492 K
+svchost.exe                   2964 Console                    1     23,836 K
+taskhostw.exe                 2380 Console                    1      7,956 K
+ctfmon.exe                    2128 Console                    1      8,476 K
+explorer.exe                  2188 Console                    1    104,176 K
+svchost.exe                   3120 Console                    1      4,376 K
+StartMenuExperienceHost.e     3408 Console                    1     19,460 K
+RuntimeBroker.exe             3516 Console                    1      5,588 K
+SearchApp.exe                 3752 Console                    1        920 K
+RuntimeBroker.exe             3864 Console                    1     18,172 K
+UserOOBEBroker.exe            4344 Console                    1      1,376 K
+TextInputHost.exe             4888 Console                    1     28,212 K
+dllhost.exe                   3220 Console                    1      2,312 K
+svchost.exe                    920 Services                   0     11,644 K
+svchost.exe                   4420 Services                   0      8,724 K
+svchost.exe                   5140 Services                   0      4,460 K
+svchost.exe                   5664 Services                   0     14,024 K
+OneDrive.exe                  3524 Console                    1     32,620 K
+svchost.exe                   1404 Services                   0      2,324 K
+SecurityHealthService.exe     3500 Services                   0      6,184 K
+ShellExperienceHost.exe       5524 Console                    1     31,768 K
+RuntimeBroker.exe             5268 Console                    1      4,632 K
+RuntimeBroker.exe             1340 Console                    1     10,624 K
+SecurityHealthSystray.exe     1724 Console                    1      2,444 K
+FileCoAuth.exe                7888 Console                    1      9,360 K
+SearchApp.exe                  676 Console                    1     31,088 K
+msedgewebview2.exe            7396 Console                    1     34,920 K
+msedgewebview2.exe            4744 Console                    1        324 K
+msedgewebview2.exe            3900 Console                    1     17,800 K
+msedgewebview2.exe             600 Console                    1     28,128 K
+msedgewebview2.exe             704 Console                    1     52,068 K
+msedgewebview2.exe            1576 Console                    1      4,204 K
+notepad.exe                   1804 Console                    1      2,740 K
+msedge.exe                    7316 Console                    1     35,408 K
+msedge.exe                    7500 Console                    1        720 K
+msedge.exe                    5944 Console                    1     17,836 K
+msedge.exe                     984 Console                    1      4,612 K
+msedge.exe                    1956 Console                    1      3,280 K
+dllhost.exe                   4784 Console                    1      7,784 K
+notepad.exe                   7280 Console                    1     36,324 K
+taskhostw.exe                 6300 Console                    1      9,480 K
+OneDrive.Sync.Service.exe     6332 Console                    1      4,056 K
+StoreDesktopExtension.exe     3404 Console                    1     16,960 K
+MicrosoftEdgeUpdate.exe       7016 Services                   0      3,468 K
+smartscreen.exe               6936 Console                    1     23,344 K
+cmd.exe                       6836 Console                    1      4,664 K
+conhost.exe                   3160 Console                    1     20,276 K
+svchost.exe                   2644 Console                    1     31,112 K
+GameBar.exe                   5340 Console                    1     78,088 K
+GameBarFTServer.exe           3448 Console                    1     28,816 K
+RuntimeBroker.exe             7528 Console                    1     29,772 K
+svchost.exe                   6128 Services                   0     22,592 K
+svchost.exe                   4392 Console                    1     16,372 K
+dllhost.exe                   6940 Console                    1      7,164 K
+dasHost.exe                   7068 Services                   0      4,712 K
+tasklist.exe                  4984 Console                    1      9,300 K
+WmiPrvSE.exe                  1536 Services                   0      9,444 K
+
+Image Name                     PID Session Name        Session#    Mem Usage Status          User Name                                              CPU Time Window Title                                                            
+========================= ======== ================ =========== ============ =============== ================================================== ============ ========================================================================
+System Idle Process              0 Services                   0          8 K Unknown         NT AUTHORITY\SYSTEM                                    19:57:41 N/A                                                                     
+System                           4 Services                   0        140 K Unknown         N/A                                                     0:01:50 N/A                                                                     
+Registry                        72 Services                   0     25,824 K Unknown         N/A                                                     0:00:01 N/A                                                                     
+smss.exe                       312 Services                   0        236 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+csrss.exe                      412 Services                   0      1,824 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+wininit.exe                    480 Services                   0        120 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+csrss.exe                      488 Console                    1      1,912 K Running         N/A                                                     0:00:12 N/A                                                                     
+winlogon.exe                   548 Console                    1      1,908 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+services.exe                   572 Services                   0      4,608 K Unknown         N/A                                                     0:00:03 N/A                                                                     
+lsass.exe                      580 Services                   0      9,592 K Unknown         N/A                                                     0:00:11 N/A                                                                     
+fontdrvhost.exe                684 Console                    1      1,120 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+fontdrvhost.exe                692 Services                   0        116 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                    708 Services                   0     18,672 K Unknown         N/A                                                     0:00:23 N/A                                                                     
+svchost.exe                    800 Services                   0     10,824 K Unknown         N/A                                                     0:00:23 N/A                                                                     
+dwm.exe                        888 Console                    1     69,812 K Running         N/A                                                     0:00:45 DWM Notification Window                                                 
+svchost.exe                    976 Services                   0     12,444 K Unknown         N/A                                                     0:00:08 N/A                                                                     
+svchost.exe                   1000 Services                   0     73,988 K Unknown         N/A                                                     1:20:03 N/A                                                                     
+svchost.exe                   1008 Services                   0     13,024 K Unknown         N/A                                                     0:00:03 N/A                                                                     
+svchost.exe                    352 Services                   0     54,356 K Unknown         N/A                                                     0:01:41 N/A                                                                     
+svchost.exe                    876 Services                   0     18,196 K Unknown         N/A                                                     0:00:04 N/A                                                                     
+svchost.exe                   1144 Services                   0     11,488 K Unknown         N/A                                                     0:00:02 N/A                                                                     
+Memory Compression            1276 Services                   0    110,728 K Unknown         N/A                                                     0:01:29 N/A                                                                     
+svchost.exe                   1360 Services                   0      5,840 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                   1428 Services                   0     15,228 K Unknown         N/A                                                     0:00:31 N/A                                                                     
+svchost.exe                   1452 Services                   0      2,744 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                   1468 Services                   0      3,340 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+spoolsv.exe                   1596 Services                   0      2,184 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                   1640 Services                   0      7,032 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                   1864 Services                   0     18,024 K Unknown         N/A                                                     0:00:05 N/A                                                                     
+MsMpEng.exe                   1976 Services                   0    103,556 K Unknown         N/A                                                     0:03:04 N/A                                                                     
+SearchIndexer.exe             1696 Services                   0     18,708 K Unknown         N/A                                                     0:00:06 N/A                                                                     
+svchost.exe                   2180 Services                   0      1,584 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+AggregatorHost.exe            2356 Services                   0      2,828 K Unknown         N/A                                                     0:00:01 N/A                                                                     
+NisSrv.exe                    2556 Services                   0      2,076 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                   2772 Services                   0      1,736 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+sihost.exe                    2872 Console                    1     17,452 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:05 N/A                                                                     
+svchost.exe                   2964 Console                    1     23,836 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:34 Windows Push Notifications Platform                                     
+taskhostw.exe                 2380 Console                    1      7,956 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:02 Task Host Window                                                        
+ctfmon.exe                    2128 Console                    1      8,476 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:02 N/A                                                                     
+explorer.exe                  2188 Console                    1    104,000 K Running         DESKTOP-561BVJ1\dylaa                                   0:49:40 N/A                                                                     
+svchost.exe                   3120 Console                    1      4,376 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:00 OLEChannelWnd                                                           
+StartMenuExperienceHost.e     3408 Console                    1     19,460 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:01 Start                                                                   
+RuntimeBroker.exe             3516 Console                    1      5,588 K Unknown         DESKTOP-561BVJ1\dylaa                                   0:00:01 N/A                                                                     
+SearchApp.exe                 3752 Console                    1        936 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:16 Search                                                                  
+RuntimeBroker.exe             3864 Console                    1     18,172 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:01 N/A                                                                     
+UserOOBEBroker.exe            4344 Console                    1      1,392 K Unknown         DESKTOP-561BVJ1\dylaa                                   0:00:00 N/A                                                                     
+TextInputHost.exe             4888 Console                    1     28,212 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:00 Microsoft Text Input Application                                        
+dllhost.exe                   3220 Console                    1      2,316 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:00 OleMainThreadWndName                                                    
+svchost.exe                    920 Services                   0     11,652 K Unknown         N/A                                                     0:00:32 N/A                                                                     
+svchost.exe                   4420 Services                   0      8,724 K Unknown         N/A                                                     1:31:06 N/A                                                                     
+svchost.exe                   5140 Services                   0      4,468 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                   5664 Services                   0     14,024 K Unknown         N/A                                                     0:00:01 N/A                                                                     
+OneDrive.exe                  3524 Console                    1     32,608 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:08 GDI+ Window (OneDrive.exe)                                              
+svchost.exe                   1404 Services                   0      2,324 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+SecurityHealthService.exe     3500 Services                   0      6,184 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+ShellExperienceHost.exe       5524 Console                    1     31,784 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:00 New notification                                                        
+RuntimeBroker.exe             5268 Console                    1      4,632 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:00 OLEChannelWnd                                                           
+RuntimeBroker.exe             1340 Console                    1     10,624 K Unknown         DESKTOP-561BVJ1\dylaa                                   0:00:01 N/A                                                                     
+SecurityHealthSystray.exe     1724 Console                    1      2,452 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:00 N/A                                                                     
+FileCoAuth.exe                7888 Console                    1      9,372 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:00 OLEChannelWnd                                                           
+SearchApp.exe                  676 Console                    1     31,100 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:06 News and interests                                                      
+msedgewebview2.exe            7396 Console                    1     34,932 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:06 N/A                                                                     
+msedgewebview2.exe            4744 Console                    1        340 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:00 N/A                                                                     
+msedgewebview2.exe            3900 Console                    1     17,828 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:05 OleMainThreadWndName                                                    
+msedgewebview2.exe             600 Console                    1     28,156 K Running         DESKTOP-561BVJ1\dylaa                                   0:01:15 N/A                                                                     
+msedgewebview2.exe             704 Console                    1     52,096 K Unknown         DESKTOP-561BVJ1\dylaa                                   0:04:32 N/A                                                                     
+msedgewebview2.exe            1576 Console                    1      4,232 K Unknown         DESKTOP-561BVJ1\dylaa                                   0:00:00 N/A                                                                     
+notepad.exe                   1804 Console                    1      2,748 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:04 script - Notepad                                                        
+msedge.exe                    7316 Console                    1     35,408 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:06 N/A                                                                     
+msedge.exe                    7500 Console                    1        728 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:00 N/A                                                                     
+msedge.exe                    5944 Console                    1     17,844 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:01 OleMainThreadWndName                                                    
+msedge.exe                     984 Console                    1      4,620 K Unknown         DESKTOP-561BVJ1\dylaa                                   0:00:00 N/A                                                                     
+msedge.exe                    1956 Console                    1      3,288 K Unknown         DESKTOP-561BVJ1\dylaa                                   0:00:00 N/A                                                                     
+dllhost.exe                   4784 Console                    1      7,784 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:00 OleMainThreadWndName                                                    
+notepad.exe                   7280 Console                    1     36,352 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:30 pppp - Notepad                                                          
+taskhostw.exe                 6300 Console                    1      9,488 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:00 Task Host Window                                                        
+OneDrive.Sync.Service.exe     6332 Console                    1      3,588 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:00 Microsoft OneDrive Sync Service                                         
+StoreDesktopExtension.exe     3404 Console                    1     16,968 K Unknown         DESKTOP-561BVJ1\dylaa                                   0:00:00 N/A                                                                     
+MicrosoftEdgeUpdate.exe       7016 Services                   0      3,468 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+smartscreen.exe               6936 Console                    1     23,344 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:00 OleMainThreadWndName                                                    
+cmd.exe                       6836 Console                    1      4,672 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:00 C:\Windows\system32\cmd.exe - tasklist  /V                              
+conhost.exe                   3160 Console                    1     20,276 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:00 N/A                                                                     
+svchost.exe                   2644 Console                    1     30,972 K Unknown         DESKTOP-561BVJ1\dylaa                                   0:00:00 N/A                                                                     
+GameBar.exe                   5340 Console                    1     77,604 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:01 CicMarshalWnd                                                           
+GameBarFTServer.exe           3448 Console                    1     28,748 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:00 N/A                                                                     
+RuntimeBroker.exe             7528 Console                    1     27,276 K Unknown         DESKTOP-561BVJ1\dylaa                                   0:00:00 N/A                                                                     
+svchost.exe                   6128 Services                   0     22,488 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                   4392 Console                    1     16,372 K Unknown         DESKTOP-561BVJ1\dylaa                                   0:00:00 N/A                                                                     
+dllhost.exe                   6940 Console                    1      7,160 K Running         DESKTOP-561BVJ1\dylaa                                   0:00:00 OleMainThreadWndName                                                    
+WmiPrvSE.exe                  1536 Services                   0     10,100 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+tasklist.exe                  3672 Console                    1      9,856 K Unknown         DESKTOP-561BVJ1\dylaa                                   0:00:00 N/A                                                                     
